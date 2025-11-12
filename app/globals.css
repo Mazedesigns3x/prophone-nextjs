@@ -3,6 +3,15 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --gold-300: #f3da8b;
+  --gold-400: #e4c86b;
+  --gold-500: #cfae50;
+  --gold-600: #a37a30;
+  --gold-700: #7a5a24;
+  --gold-rgb: 207, 174, 80;
+  --navy-900: #001a33;
+  --navy-800: #003366;
+  --navy-700: #0a0e27;
 }
 
 @theme inline {
@@ -23,4 +32,33 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-gold {
+  color: var(--gold-400) !important;
+}
+
+.text-gold-strong {
+  color: var(--gold-500) !important;
+}
+
+.text-gold-soft {
+  color: var(--gold-300) !important;
+}
+
+.bg-gold {
+  background-color: var(--gold-500) !important;
+  color: #1c1c1c !important;
+}
+
+.border-gold {
+  border-color: var(--gold-500) !important;
+}
+
+.border-gold-soft {
+  border-color: rgba(var(--gold-rgb), 0.4) !important;
+}
+
+.shadow-gold {
+  box-shadow: 0 15px 45px rgba(var(--gold-rgb), 0.35);
 }
